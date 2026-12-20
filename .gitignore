@@ -1,0 +1,4 @@
+calculator
+*.o
+*.exe
+prog5_log.txt
